@@ -1,0 +1,32 @@
+# Session/tool files
+claude_resume.sh
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Data (large, regenerable)
+data/alignments/
+data/alignments_ox/
+data/alignments_oxx/
+data/models/
+data/ablation_*/
+*.pkl
+*.pt
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
